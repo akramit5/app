@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AkramFlix</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h1 class="logo">AKRAMFLIX</h1>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#drama">Drama</a>
+            <a href="#movies">Movies</a>
+            <a href="#series">Web Series</a>
+        </nav>
+    </header>
+
+    <!-- Main Banner -->
+    <section class="banner">
+        <div class="banner-content">
+            <h2>Welcome to AkramFlix</h2>
+            <p>Watch your favourite movies and dramas.</p>
+            <button>Explore Now</button>
+        </div>
+    </section>
+
+    <!-- Drama Category -->
+    <section class="movie-section" id="drama">
+        <h2>Drama</h2>
+        <div class="movie-container" id="drama-movies"></div>
+    </section>
+
+    <!-- Movies Category -->
+    <section class="movie-section" id="movies">
+        <h2>Popular Movies</h2>
+        <div class="movie-container" id="popular-movies"></div>
+    </section>
+
+    <!-- Web Series Category -->
+    <section class="movie-section" id="series">
+        <h2>Web Series</h2>
+        <div class="movie-container" id="web-series"></div>
+    </section>
+
+   
+
+    <!-- Video Player -->
+<div id="video-modal" class="video-modal">
+    <div class="video-content">
+        <button onclick="closeVideo()">Close X</button>
+        <h2 id="video-title"></h2>
+        <video id="video-player" controls width="100%">
+            Your browser does not support video.
+        </video>
+    </div>
+</div>
+
+  <script src="/js/movies.js"></script>
+</body>
+</html>
+

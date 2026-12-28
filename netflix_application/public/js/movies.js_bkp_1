@@ -1,0 +1,104 @@
+
+const movies = [
+    {
+        title: "Chhota Sheru - Adopt Baby Sheru",
+        category: "Drama",
+        image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba",
+        video: "https://myapplication5.s3.ap-southeast-2.amazonaws.com/Chhota%20Sheru%20Adopt%20Baby%20Sheru%20Bhai%20-%20Sheru%20Bhai%20Life%20Simulator_1080p60.mp4?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEPn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaDmFwLXNvdXRoZWFzdC0yIkgwRgIhAPNDO4xRdJcuN3nVJ3PytzuafZaE16AiS0%2F0%2BuiaHaXEAiEAx5I3%2Bth%2B42EN5zzv2hILqyi%2BnME%2FId5TfnAVyIsDZfAqqwkIwv%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwxNTk4NjIyOTY4MTciDLIE%2F6ApDqDc4rjA4Sr%2FCLmoSNAgOl%2B51G8LONdX%2BYtNM9Ya5bSL8ivKIekTsimvFVqdga6V2GAA%2BA81uGbShH8gD45lJEgFnPp6bsFp3n6nCnYC8OLLt%2Fn8rziVpQnsdxes3W%2BEX6%2BbhqxEDeb81msdiq5G%2FuneNdSKwKSjHEzV4xYimwzNkNAnaBkRbc5wq9FcQiVCSPpS%2Bx2c2viaigmmHV4fWNynB5uCHdlYdkb8N6vQI7WXDFzi7OKxJJVEbPHs9UY3qlfK7tudRcyAN5Y5ZAOemikFT1WAK%2BziMhrgewJuTQ9VDCG1WD3z5ipFIgQyDJbZHjJWJm7gaGY8Wt8%2Fx4aqp9UH5M%2BsfVkpxVnjN7QQohRnWmCDHN8k3uf3p82wb85P4XaePU9uqAYpZH8spp3yy%2FXvnrR97eOt9J7Wey8LMypEH0n%2BY4HB2OAUB2cs3JV2gWzW3pQ1E2WFmHG59D%2FY1dNXnaj2w9OycMXjWZ7WBYbUhX1XYxFBOZdYcEIgZOGHVa8ybpd0xocAZWzTjFhZxgPr3BFLhk54mSd5lnWSmRp84CSvl%2BlL2rennWdR7rLo1zIEp74Gs8Hz4%2BZeQgc38%2FSiE%2B8UOlZN9h7wtFGyhJhm5Hdk1v5MzBn8FVTV3jcT4rVBgTemFUaujog8VgNUWK05c%2FD0YisfSq%2Fi%2BDoGMMCkFQINyauXON4%2FqlcFcm%2BHwEtU%2FzxRSMWFQOMUxTtwwvvreznjaxHdBfy6ar0n1JpJVItvUauMUnQrkYnriz3yTNv01dls%2BPN1N1ejvk9zEkOvuTi3kKKZmJOfIDugX5W6I4DdjoV35IupR22O625Y9n9Q0IaTcayidjl4y4v0XiorBaG%2BGhkYj23oXsiZZeRBigOo8RqxL0IEiOJnCF68aiOwuoc33GZJWTvGou%2BgnwiOxpiOWCmJUg3M%2F%2FH8AXqm%2FkLGWcTbFonN8ncbXjuUqGA%2Fnp6A87%2FqACgm7qQg3815amDKYjhFZU9A3QOs3WEftDjmPd2P28zyc77vBDRh4RA2CqZ8OAhLxz9dvqcaDsM1RYYwL4ozI1aMmGjY6GI8GOSUbyxQsX1RA%2F5Y5CxDFbdIgGHAY4NGMYWvjQYorU5M%2FJLXJyz2au9L7Q2AE4S9YFopzMh6f1Qqxg5oUViPVaopXPs7xEsQqRdi0F7aP9MkIW5PkoEGFKUm6viJXLcBYM%2BifyLCWEKt3c2v5SD%2FuPFboFbSDz55%2BHacP3JRDreg%2FaeAjCWLsJ%2Fm62q6a%2FTOdC%2FB5gl1XLhCZT%2BWuCHm60k9Y6UKTSVgD8VL%2FASMW2rNPjWqw8lSR9mp5gpwQhBAtDzgAR8KT%2FjyY08Khvyp9EUKSN3J4pTC1gkIPD1kPbeUTDKDPPsVAch1R0waHw%2Ftqul8AoqoUSzx%2B9YXEuHw4Hf7FbSPM%2FaDN3EXIPujTGmX1xXo6zXB4sKbv2fPvKIXzEdtuYNmthpnmUqtPOmAgzCLA1%2BE9iiecP1luVJFL4q9kE6kRuVryiPEVO3owoPufX4k6Kl8rzx1s8JtKuz0tlCMF7%2FYfD9RMJOqyNkGOtcCEqXstCRJRnMiO%2FOic7biZPHzI6BUkSFeWd%2BAS0Ub7DlBjXrjvabLxS9BCC5jmy7lz8YTR1aFFOg%2B8Z2A2pVeVjqcnYXbaASXIGtiBCH3e5ZYmHqYpdUCtzHvZgd2yZmIKEJGvi2%2FOvppx1hUvvgPdHAchRxd9dw3A1BX2zGYbN9dGchWOVRC9%2FyugDGCmN%2Fc1rXEVWjveoI5aKcsE3KS2RFZHRBr8QpvMLSAjTygda%2BWqa6GMaJco5%2BcIXr3GL0b0CQqKQEBnRuzi6DLm2yYZxzM3YBvKdpD5Sq%2FhKxc%2Bl0N%2BiRFIiUrfTeAKYCge6OaeejqkRd6c0RZPBuDcZa%2B9BECKtdSAn0eAjqzHapbAd1H4bAEaajLvItGwjv6FnbJ9imeJNqgYVfOjb3mOY3oKPDEofpsQxLYiGHR6HDIrjWwMGx1tIdh6pXaBvCUnVr0j%2F%2BkOBRkeg%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIASKOEJCDY27TCJY7E%2F20261228%2Fap-southeast-2%2Fs3%2Faws4_request&X-Amz-Date=20261228T164238Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&X-Amz-Signature=a9871beabc365eba8a0270c8dea6c01c935e926bd78490d49438a3b55e8fa544"
+    },
+    {
+        title: "Drama Movie 1",
+        category: "Drama",
+        image: "https://images.unsplash.com/photo-1440404653325-ab127d49abc1",
+        video: ""
+    },
+    {
+        title: "Drama Movie 2",
+        category: "Drama",
+        image: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba",
+        video: ""
+    },
+    {
+        title: "Action Movie 1",
+        category: "Movies",
+        image: "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c",
+        video: ""
+    },
+    {
+        title: "Action Movie 2",
+        category: "Movies",
+        image: "https://images.unsplash.com/photo-1478720568477-152d9b164e26",
+        video: ""
+    },
+    {
+        title: "Web Series 1",
+        category: "Web Series",
+        image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+        video: ""
+    },
+    {
+        title: "Web Series 2",
+        category: "Web Series",
+        image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455",
+        video: ""
+    }
+];
+
+function displayMovies(category, containerId) {
+    const container = document.getElementById(containerId);
+
+    const filteredMovies = movies.filter(
+        movie => movie.category === category
+    );
+
+    filteredMovies.forEach(movie => {
+        const card = document.createElement("div");
+        card.className = "movie-card";
+
+        card.innerHTML = `
+            <img src="${movie.image}" alt="${movie.title}">
+            <h3>${movie.title}</h3>
+            <button>Play</button>
+        `;
+
+        card.querySelector("button").addEventListener("click", () => {
+            playVideo(movie);
+        });
+
+        container.appendChild(card);
+    });
+}
+
+function playVideo(movie) {
+    if (!movie.video) {
+        alert("Video is not available yet!");
+        return;
+    }
+
+    const modal = document.getElementById("video-modal");
+    const player = document.getElementById("video-player");
+
+    document.getElementById("video-title").textContent = movie.title;
+
+    player.src = movie.video;
+    modal.style.display = "block";
+
+    player.play().catch(error => {
+        console.log("Playback could not start:", error);
+    });
+}
+
+function closeVideo() {
+    const player = document.getElementById("video-player");
+
+    player.pause();
+    player.removeAttribute("src");
+    player.load();
+
+    document.getElementById("video-modal").style.display = "none";
+}
+
+displayMovies("Drama", "drama-movies");
+displayMovies("Movies", "popular-movies");
+displayMovies("Web Series", "web-series");
+
